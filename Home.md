@@ -11,23 +11,22 @@ Perhaps the main feature of cryptocurrency is that it does not have a special re
 
 ## Pros and Cons of Cryptocurrency
 
+Pros and Cons of Cryptocurrency
+
 Pros:
 
-•	The undoubted advantages of bitcoins and other cryptocurrencies include the following:
-•	Cryptocurrency does not depend on the financial policy of the state; its capitalization is based on the voluntary participation of 
-        people/organizations around the world.
-•	Bitcoin accounts cannot be blocked by supervisory authorities.
-•	Operations on the use of cryptocurrency are anonymous and cannot be canceled by any regulatory authorities (as we said above, they simply do 
-        not exist in the field of electronic currencies).
-•	Bitcoins cannot be copied - all digital codes are unique.
-•	Great opportunities for speculation by all market participants, for example, it is possible to provide or receive a loan in bitcoins on 
-        favorable terms.
-•	In the case of lending in bitcoins, there is no fixed commission fee (sometimes a commission as such), it is set by the participants in lending in cryptocurrency. As a rule, the higher the loan commission is set, the more active investors react to offers.   
+* The undoubted advantages of bitcoins and other cryptocurrencies include the following:
+* Cryptocurrency does not depend on the financial policy of the state; its capitalization is based on the voluntary participation of people / organizations around the world.
+* Bitcoin accounts cannot be blocked by supervisory authorities.
+* Operations on the use of cryptocurrency are anonymous and cannot be canceled by any regulatory authorities (as we said above, they simply do not exist in the field of electronic currencies).
+* Bitcoins cannot be copied - all digital codes are unique.
+* Great opportunities for speculation by all market participants, for example, it is possible to provide or receive a loan in bitcoins on favorable terms.
+* In the case of lending in bitcoins, there is no fixed commission fee (sometimes a commission as such), it is set by the participants in lending in cryptocurrency. As a rule, the higher the loan commission is set, the more actively investors react to offers.   
 Cons:
-●	In the event of an erroneous operation in cryptocurrency or loss of access to it, nothing can be done to correct the situation;
-●	The inability to predict the long-term rate of the cryptocurrency (high risk of a sharp loss in value);
-●	Dependence of cryptocurrency on electronic media: in the event of a global collapse and failure of servers that contain virtual money, the possibility of data recovery will be questionable;
-●	Lack of stable provision of cryptocurrencies. 
+* In the event of an erroneous operation in cryptocurrency or loss of access to it, nothing can be done to correct the situation;
+* The inability to predict the long-term rate of the cryptocurrency (high risk of a sharp loss in value);
+* Dependence of cryptocurrency on electronic media: in the event of a global collapse and failure of servers that contain virtual money, the possibility of data recovery will be questionable;
+* Lack of stable provision of cryptocurrencies. 
 
 ## Features of Loans in Cryptocurrency.
 
